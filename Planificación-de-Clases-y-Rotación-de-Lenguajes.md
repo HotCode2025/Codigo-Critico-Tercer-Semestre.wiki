@@ -4,8 +4,8 @@ Para asegurar la participación de los 6 miembros del equipo, trabajamos con un 
 
 | Clase | 👑 Scrum Master | Dupla 1 (Ariel y Agustina) | Dupla 2 (Daniel y Damián) | Dupla 3 (Joel y Santino) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Clase 1** | **Juan Ariel** *(Sprint 1)* | **Python:** Excepciones, Descarga de PDF con teoría | **JS:** Proyecto: MundoPC con JavaScript | **Java:** Laboratorio en Java |
-| **Clase 2** | **Juan Ariel** *(Sprint 1)* | **Java:** Bloques en Java | **Python:** Manejo de archivos en Python | **JS:** Modo strict y sobreescritura en JS |
+| **Clase 1** | **Ariel** *(Sprint 1)* | **Python:** Excepciones, Descarga de PDF con teoría | **JS:** Proyecto: MundoPC con JavaScript | **Java:** Laboratorio en Java |
+| **Clase 2** | **Ariel** *(Sprint 1)* | **Java:** Bloques en Java | **Python:** Manejo de archivos en Python | **JS:** Modo strict y sobreescritura en JS |
 | **Clase 3** | **Agustina** *(Sprint 2)* | **JS:** Polimorfismo y instanceof en JS | **Java:** forEach, autoboxing, unboxing y Modificadores de acceso en Java | **Python:** Proyecto catálogo de películas |
 | **Clase 4** | **Agustina** *(Sprint 2)* | **Python:** PostgreSQL y Python | **JS:** Manejo de errores en JS | **Java:** Sobreescritura, Polimorfismo y instanceof en Java |
 | **Clase 5** | **Daniel** *(Sprint 3)* | **Java:** Conversión de objetos, DownCasting, Upcasting, equals, hashcode, abstracción en Java | **Python:** Registros con PostgreSQL y Python | **JS:** Función flecha (arrow function) JS |
