@@ -14,7 +14,7 @@ Para asegurar la participación de los 6 miembros del equipo, trabajamos con un 
 | **Clase 8** | **Damián** *(Sprint 4)* | **Java:** Excepciones en Java | **Python:** Capa de datos: Logging y PostgreSQL Parte 2 | **JS:** El salto del Caballo: algoritmo en JS |
 | **Clase 9** | **Joel** *(Sprint 5)* | **JS:** Las torres de Hanoi: algoritmo en JS | **Java:** Proyecto: calculadoraUTN en Java | **Python:** Capa de datos: Logging y PostgreSQL Parte 3 |
 | **Clase 10** | **Joel** *(Sprint 5)* | **Python:** Pool de conexiones con Python y PostgreSQL Parte 1 | **JS:** Promise en JS | **Java:** Proyecto. Listar Personas en Java |
-| **Clase 11** | **Santino** *(Sprint 6)* | **Java:** Proyecto: Estudiantes parte 1 y 2 en Java | **Python:** Pool de conexiones con Python y PostgreSQL Parte 2 | **JS:** Prácticas en JS |
+| **Clase 11** | **Santino y Maximiliano** *(Sprint 6)* | **Java:** Proyecto: Estudiantes parte 1 y 2 en Java | **Python:** Pool de conexiones con Python y PostgreSQL Parte 2 | **JS:** Prácticas en JS |
 
 ---
 ## **¿Qué hace el Scrum Master en las clases que le tocan?**
