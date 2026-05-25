@@ -2,7 +2,7 @@
 
 Para asegurar la participación de los 6 miembros del equipo, trabajamos con un sistema de **Duplas Rotativas** en cada sprint, alternando entre Python, JavaScript y Java.
 
-| Clase | 👑 Scrum Master | Dupla 1 (Ariel y Agustina) | Dupla 2 (Daniel y Damián) | Dupla 3 (Joel y Santino) |
+| Clase | 👑 Scrum Master | Dupla 1 (Ariel y Agustina) | Dupla 2 (Daniel y Damián) | Dupla 3 (Joel, Maximiliano y Santino) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Clase 1** | **Ariel** *(Sprint 1)* | **Python:** Excepciones, Descarga de PDF con teoría | **JS:** Proyecto: MundoPC con JavaScript | **Java:** Laboratorio en Java |
 | **Clase 2** | **Ariel** *(Sprint 1)* | **Java:** Bloques en Java | **Python:** Manejo de archivos en Python | **JS:** Modo strict y sobreescritura en JS |
