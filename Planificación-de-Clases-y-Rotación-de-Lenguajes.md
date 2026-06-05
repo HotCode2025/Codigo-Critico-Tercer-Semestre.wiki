@@ -1,6 +1,6 @@
 ## 📅  Planificación de Clases y Rotación de Lenguajes
 
-Para asegurar la participación de los 6 miembros del equipo, trabajamos con un sistema de **Duplas Rotativas** en cada sprint, alternando entre Python, JavaScript y Java.
+Para asegurar la participación de los 7 miembros del equipo, trabajamos con un sistema de **Duplas Rotativas** en cada sprint, alternando entre Python, JavaScript y Java.
 
 | Clase | 👑 Scrum Master | Dupla 1 (Ariel y Agustina) | Dupla 2 (Daniel y Damián) | Dupla 3 (Joel, Maximiliano y Santino) |
 | :--- | :--- | :--- | :--- | :--- |
